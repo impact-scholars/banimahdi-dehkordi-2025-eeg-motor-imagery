@@ -1,0 +1,40 @@
+version: 1
+
+# Converted from Zenodo record 15315501 (https://zenodo.org/records/15315501).
+project:
+  id: isp-banimahdi-dehkordi-2025-eeg-motor-imagery
+  title: "EEG-Based Classification of Motor Imagery and Movement Across Brain Regions"
+  doi: 10.5281/zenodo.15315501
+  date: 2025-05-01
+  authors:
+  - name:
+      given: "Sarah"
+      family: "Banimahdi Dehkordi"
+    affiliations:
+    - "Department of Orthotics and Prosthetics, School of Rehabilitation, Medical School, Isfahan University of Medical Science"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Abdul Rauf"
+      family: "Anwar"
+    affiliations:
+    - "Uniklinkum RWTH Aachen, Aachen, Germany."
+    # roles: from the CRediT sheet
+  keywords:
+  - "Brain-Computer Interfaces (BCI)"
+  - "Brodmann areas"
+  - "Support Vector Machines"
+  github: https://github.com/impact-scholars/banimahdi-dehkordi-2025-eeg-motor-imagery
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/Z55MBgAdUPM?feature=shared
+  - file: "ISP2025-SUNKARD-Code & Dataset.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/Z55MBgAdUPM?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
