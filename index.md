@@ -7,6 +7,10 @@ acknowledgements: |
   I sincerely thank my mentor, Dr. Rauf Anwar, for their invaluable guidance, encouragement, and insightful feedback throughout this research. Their support has been instrumental in shaping this study. I would also like to acknowledge my group members, Daksh Mehta, Navid Noroozi, and Suvadeep Maiti, for their collaboration and contributions to this project.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15315501>.
+:::
+
 +++ {"part": "summary"}
 
 ![Poster titled "Brain Activation in Imagined and Actual Movement: Insights for BCIs and Rehabilitation", with cartoon brains sitting in a chair, dreaming of walking, working at a laptop and wearing EEG electrodes, beside three paragraphs. When we move our limbs or walk, certain areas of the brain, like Brodmann areas 4 and 6, become active. But what happens when we only imagine moving? In order to investigate this, our study analyzed EEG data from 52 participants. We found that imagining movement not only activates these same motor-related areas but also engages additional brain regions. Notably, Brodmann areas 5 and 7, linked to sensory processing and motor imagery, showed significant activity. By using machine learning techniques, we identified the parietal cortex as a key player, with the highest classification accuracy (58%). This evidence suggests its strong role in integrating imagined and actual movements. Our findings reinforce the idea that the brain remains highly engaged even when movement is only visualized. By gaining insight into the inner working of the brain, brain-computer interfaces (BCIs) can help people who have trouble moving because of an injury or neurological condition, by understanding how these neural mechanisms work. By refining our models and exploring region-specific brain activity, we hope to contribute to more effective rehabilitation strategies in the future.](ISP2025-SummaryGeneralPublic.png)
