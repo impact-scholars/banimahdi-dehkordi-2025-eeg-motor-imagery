@@ -1,33 +1,48 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15315501 (https://zenodo.org/records/15315501): manuscript PDF,
+# figure, public summary, contributors sheet and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-banimahdi-dehkordi-2025-eeg-motor-imagery
+  title: EEG-Based Classification of Motor Imagery and Movement Across Brain Regions
+  doi: 10.5281/zenodo.15315501
+  date: 2025-05-01
+  authors:
+  - name:
+      given: Sara
+      family: Banimahdi Dehkordi
+      literal: Sara Banimahdi Dehkordi
+    email: sarahdehkordii@gmail.com
+    corresponding: true
+    affiliations:
+    - Department of Orthotics and Prosthetics, School of Rehabilitation, Medical School, Isfahan University of Medical Science, Iran
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Writing - original draft]
+  - name:
+      given: Abdul Rauf
+      family: Anwar
+    email: raufanwar@gmail.com
+    corresponding: true
+    affiliations:
+    - Uniklinkum RWTH Aachen, Aachen, Germany
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Writing - original draft]
+  keywords:
+  - Brain-Computer Interfaces (BCI)
+  - Machine Learning
+  - Support Vector Machines
+  - Brodmann areas
   github: https://github.com/impact-scholars/banimahdi-dehkordi-2025-eeg-motor-imagery
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/Z55MBgAdUPM?feature=shared
+  - file: "ISP2025-SUNKARD-Code & Dataset.zip"
+    title: Code and dataset
+  - file: ISP2025-SummaryGeneralPublic.png
+    title: Summary for the general public (illustrated)
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/Z55MBgAdUPM?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
